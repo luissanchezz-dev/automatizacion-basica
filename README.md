@@ -1,4 +1,11 @@
-Automatización Básica
+# Automatización básica
 
-- Scripts en PowerShell para tareas repetitivas de administración
-- Reportes generados automáticamente en CSV
+Script que hace ping a una dirección (ej. 8.8.8.8) y guarda el resultado en un archivo de texto.
+
+## Uso
+
+Ejemplo:
+
+```bash
+bash ping_check.sh 8.8.8.8
+```
